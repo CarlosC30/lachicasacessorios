@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+background: radial-gradient(circle,rgb(240, 212, 224) 93%);
+}
+
+span{
+    color: #e95ba2;
+    font-weight: bold;
+    color: rgb(39, 34, 34);
+    cursor: pointer;
+}
+
+p{
+    color: rgb(39, 34, 34);
+    font-size: 16px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #333;
+}
+
+footer{
+    background-color: #333;
+    color: white;
+}
